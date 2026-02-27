@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <title>Mood Face Calendar</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Mood Face Calendar</h1>
+  <p class="subtitle">How do you feel today?</p>
+
+  <div id="moodContainer" class="mood-container"></div>
+
+  <button id="saveBtn" disabled>Save Mood</button>
+
+  <textarea 
+    id="noteInput" 
+    class="noteArea" 
+    placeholder="Write a note for today...">
+  </textarea>
+
+  <hr>
+
+  <h2>This Month</h2>
+  <div id="calendar" class="calendar"></div>
+
+</div>
+
+
+<div id="editModal" class="modal hidden">
+  <div class="modalContent">
+
+    <h3>Edit Entry</h3>
+
+    <div id="modalMoodContainer" class="modalMoodGrid"></div>
+
+    <textarea 
+      id="modalNoteInput" 
+      class="noteArea" 
+      placeholder="Edit your note...">
+    </textarea>
+
+    <div class="modalButtons">
+      <button id="updateBtn">Update</button>
+      <button id="deleteBtn" class="dangerBtn">Delete</button>
+      <button id="closeModalBtn">Close</button>
+    </div>
+
+  </div>
+</div>
+
+<script src="./renderer.js"></script>
+</body>
+</html>
